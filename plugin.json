@@ -3,6 +3,7 @@
     "name": "Unified Taskbar",
     "description": "Running apps grouped by workspace with per-workspace pills",
     "version": "1.2.0",
+    "requires_dms": ">=2.0.0",
     "author": "Joshua Landau",
     "type": "widget",
     "capabilities": ["dankbar-widget", "compositor-integration"],

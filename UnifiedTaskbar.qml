@@ -9,6 +9,7 @@ import qs.Common
 import qs.Modules.Plugins
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 import "TaskbarModel.js" as TaskbarLogic
 
 PluginComponent {
@@ -422,7 +423,7 @@ PluginComponent {
                                 color: windowCloseArea.containsMouse
                                     ? Theme.errorPressed : "transparent"
 
-                                DankIcon {
+                                DIcon {
                                     anchors.centerIn: parent
                                     name: "close"
                                     size: 12
@@ -787,7 +788,7 @@ PluginComponent {
                     visible: status === Image.Ready
                 }
 
-                DankIcon {
+                DIcon {
                     anchors.left: parent.left
                     anchors.leftMargin: root.compactMode ? Math.round((parent.width - appEntry.entryIconSize) / 2) : root.iconPadding
                     anchors.verticalCenter: parent.verticalCenter
@@ -847,7 +848,7 @@ PluginComponent {
                     }
                 }
 
-                DankRipple {
+                DRipple {
                     id: entryRipple
                     cornerRadius: Theme.cornerRadius * 1.5
                 }
