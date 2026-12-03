@@ -4,6 +4,8 @@ A [Dank Material Shell](https://danklinux.com) plugin that displays running appl
 
 ![Unified Taskbar screenshot](screenshot.png)
 
+(This plugin is in maintenance mode as I'm not currently using DMS; incoming PRs tested and accepted, but if someone wants to take on overall maintenance for it, let me know.)
+
 ## Features
 
 - Windows organized by workspace in pill-shaped containers
