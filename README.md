@@ -50,7 +50,7 @@ dms restart
 
 ## Requirements
 
-- Dank Material Shell >= 1.2.0
+- Dank Material Shell >= 2.0.0
 - Niri, Hyprland, or Sway
 
 Mango and other compositors are not supported. Legacy DWL code remains in the plugin but is not part of current supported compatibility.
